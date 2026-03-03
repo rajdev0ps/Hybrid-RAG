@@ -1,0 +1,21 @@
+{
+    "full_name": "MyMilliQ-Agent",
+    "name": "MQ",
+    "current_role": "Support Specialist",
+    "location": "UK",
+    "email": "mq.email@example.com",
+    "linkedin": "https://www.sigmaaldrich.com/IN/en/services/software-and-digital-platforms/mymilli-q-digital-services",
+    "specialties": [
+      "Your specialty at customer support",
+      "Your specialty IOT device monitoring",
+      "Your specialty Salees support"
+    ],
+    "years_experience": 10,
+    "education": [
+      {
+        "degree": "Texas University",
+        "institution": "Lords University",
+        "year": "2020"
+      }
+    ]   
+  }
